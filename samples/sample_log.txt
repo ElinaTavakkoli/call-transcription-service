@@ -1,0 +1,10 @@
+2026-12-17 18:18:18,542 | INFO | Service started
+2026-12-17 18:18:18,543 | INFO | Loading Whisper model: small
+2026-12-17 18:18:27,566 | INFO | Whisper model loaded
+2026-12-17 18:18:57,584 | INFO | Processing: out-09999999999-20261209-143015.mp3
+2026-12-17 18:18:57,652 | INFO | Filename parsed successfully
+2026-12-17 18:18:57,652 | INFO | Transcription started
+2026-12-17 18:19:06,511 | INFO | Transcription completed in 8.87 seconds
+2026-12-17 18:19:06,521 | INFO | Transcript length: 33 characters
+2026-12-17 18:19:06,521 | INFO | Sending data to API
+2026-12-17 18:19:07,509 | INFO | File processed successfully. HTTP 200

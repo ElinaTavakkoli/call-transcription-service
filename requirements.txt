@@ -1,0 +1,4 @@
+openai-whisper==20250625
+requests==2.34.2
+python-dotenv==1.2.4
+torch==2.15.0
